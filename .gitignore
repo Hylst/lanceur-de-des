@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env*
+!.env.example
+*.code-workspace
+
+# fichiers locaux d agents, jamais publies
+.opencode/
+.claude/
+.agents/
+CLAUDE.md
+AGENTS.md
+
+# archives de travail
+*.zip
