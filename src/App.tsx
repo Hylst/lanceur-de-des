@@ -424,7 +424,7 @@ export default function App() {
   }, [theme, selectedTexture.id, soundEnabled, volume, animSpeed]);
 
   useEffect(() => {
-    document.title = "Lanceur de dés 3D — Geoffroy Streit";
+    document.title = "Le Lanceur de dés : critique sur un 20";
   }, []);
 
   useEffect(() => {
