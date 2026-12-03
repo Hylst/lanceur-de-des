@@ -728,7 +728,7 @@ export default function App() {
                   <h2 className="section-title">Préparer le lancer</h2>
                 </div>
                 <div className="flex gap-2">
-                  <button className="subtle-button" onClick={() => setShowSettings((s) => !s)} title="Paramètres">
+                  <button type="button" className="subtle-button" aria-label="Paramètres" onClick={() => setShowSettings((s) => !s)} title="Paramètres">
                     ⚙️
                   </button>
                   <button className="subtle-button" onClick={clearPool}>
@@ -802,9 +802,9 @@ export default function App() {
                         <span>{DIE_META[type].flavor}</span>
                       </div>
                       <div className="die-picker-card__controls">
-                        <button className="qty-button" onClick={() => adjustCount(type, -1)}>−</button>
+                        <button type="button" className="qty-button" aria-label={`Retirer un dé ${type}`} onClick={() => adjustCount(type, -1)}>−</button>
                         <span className="qty-display">{counts[type]}</span>
-                        <button className="qty-button" onClick={() => adjustCount(type, 1)}>+</button>
+                        <button type="button" className="qty-button" aria-label={`Ajouter un dé ${type}`} onClick={() => adjustCount(type, 1)}>+</button>
                       </div>
                     </div>
                   </div>
@@ -829,9 +829,9 @@ export default function App() {
                 <div className="panel panel--inner">
                   <div className="panel-label">Modificateur</div>
                   <div className="modifier-row">
-                    <button className="qty-button" onClick={() => setModifier((value) => Math.max(-30, value - 1))}>−</button>
+                    <button type="button" className="qty-button" aria-label="Diminuer le modificateur" onClick={() => setModifier((value) => Math.max(-30, value - 1))}>−</button>
                     <span className="modifier-value">{modifier > 0 ? `+${modifier}` : modifier}</span>
-                    <button className="qty-button" onClick={() => setModifier((value) => Math.min(30, value + 1))}>+</button>
+                    <button type="button" className="qty-button" aria-label="Augmenter le modificateur" onClick={() => setModifier((value) => Math.min(30, value + 1))}>+</button>
                   </div>
                 </div>
               </div>
