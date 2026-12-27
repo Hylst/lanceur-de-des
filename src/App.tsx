@@ -544,7 +544,7 @@ export default function App() {
         <header className="panel hero-panel">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
             <div className="max-w-3xl">
-              <div className="hero-eyebrow">Créateur : Geoffroy Streit</div>
+              <div className="hero-eyebrow">Créateur : Geoffroy Streit (Hylst) · Graphismes générés par IA</div>
               <h1 className="hero-title">Lanceur de dés 3D immersif</h1>
               <p className="hero-copy">
                 Polyèdres réguliers rendus en WebGL temps réel : tétraèdre, cube, octaèdre, dodécaèdre et icosaèdre,
